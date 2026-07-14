@@ -1,1 +1,1 @@
-# 3tier-mern-githubactions
+# 3 Tier MERN Project
